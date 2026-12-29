@@ -1,0 +1,20 @@
+{
+    "model_name": "fraud_detection_lightgbm",
+    "model_version": "1.0",
+    "algorithm": "LightGBM",
+    "best_iteration": 77,
+    "feature_count": 79,
+    "threshold": 0.4,
+    "threshold_status": "validation_candidate_not_production",
+    "training_period": "2019-01-01 to 2019-12-31",
+    "validation_period": "2020-01-01 to 2020-06-21",
+    "validation_metrics": {
+        "roc_auc": 0.995498,
+        "average_precision": 0.911349,
+        "precision": 0.904739,
+        "recall": 0.826772,
+        "f1": 0.864
+    },
+    "lightgbm_version": "4.5.0",
+    "sklearn_version": "1.4.2"
+}
